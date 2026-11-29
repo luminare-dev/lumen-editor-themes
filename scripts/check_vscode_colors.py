@@ -2,10 +2,11 @@
 """Check that every workbench colour id in the VS Code themes exists in VS Code itself.
 
 VS Code publishes no standalone schema file for colour themes; the ids are registered in its
-source with registerColor('id', ...). CI checks out the pinned release's src/vs (sparse, see
-.github/workflows/themes.yml) and passes it here:
+source with registerColor('id', ...), and built-in extensions list theirs in package.json. CI
+checks out the pinned release's src/vs and extensions/git (sparse, see
+.github/workflows/themes.yml) and passes src/vs here:
 
-  python3 scripts/check_vscode_colors.py --src vscode/src/vs
+  python3 scripts/check_vscode_colors.py --src vscode/src/vs   (reads vscode/extensions/ too)
 
 Python standard library only. Exit 1 lists unknown ids (a typo, or an id VS Code removed).
 """
@@ -26,6 +27,11 @@ ANSI_KEY = re.compile(r"['\"](terminal\.ansi[A-Za-z]+)['\"]")
 
 def known_ids(src: Path) -> set[str]:
     ids: set[str] = set()
+    # Built-in extensions (git: gitDecoration.*) contribute colours in their package.json.
+    extensions = src.parent.parent / "extensions"
+    for manifest in extensions.glob("*/package.json") if extensions.is_dir() else []:
+        data = json.loads(manifest.read_text(encoding="utf-8"))
+        ids.update(c["id"] for c in data.get("contributes", {}).get("colors", []))
     for path in src.rglob("*.ts"):
         text = path.read_text(encoding="utf-8", errors="replace")
         ids.update(REGISTER.findall(text))

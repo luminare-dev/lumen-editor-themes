@@ -87,7 +87,8 @@ jobs:
           set -euo pipefail
           python3 scripts/package_release.py --ref HEAD --version "${TAG#v}" --name "$ARCHIVE_NAME" --out release
           bash scripts/package_editors.sh release all
-          (cd dist && zip -q -r "../release/lumen-themes-files-${TAG#v}.zip" . -x 'jetbrains/build/*' 'jetbrains/.gradle/*')
+          (cd dist && zip -q -r "../release/lumen-themes-files-${TAG#v}.zip" . \
+            -x 'jetbrains/build/*' 'jetbrains/.gradle/*')
           (cd release && rm -f SHA256SUMS && sha256sum -- *.tar.gz *.vsix *.zip > SHA256SUMS && sha256sum -c SHA256SUMS)
 
       - name: Hand the files to the publish job

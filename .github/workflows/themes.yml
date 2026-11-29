@@ -64,7 +64,7 @@ jobs:
           set -euo pipefail
           git clone --quiet --depth 1 --branch "$VSCODE_TAG" --filter=blob:none --sparse \
             https://github.com/microsoft/vscode.git "$RUNNER_TEMP/vscode"
-          git -C "$RUNNER_TEMP/vscode" sparse-checkout set src/vs/platform src/vs/workbench src/vs/editor
+          git -C "$RUNNER_TEMP/vscode" sparse-checkout set src/vs/platform src/vs/workbench src/vs/editor extensions/git
           python3 scripts/check_vscode_colors.py --src "$RUNNER_TEMP/vscode/src/vs"
 
       - name: Zed and Windows Terminal schemas

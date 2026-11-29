@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+# Local build output (dist/ holds the committed, generated themes)
+/out/
+/release/
+/screenshots/
+# Gradle (dist/jetbrains is built in CI only)
+.gradle/
+dist/jetbrains/build/
+*.vsix
+# Local tool installs
+node_modules/
+# Never commit environment files
+.env
+.env.*

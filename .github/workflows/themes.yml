@@ -75,8 +75,12 @@ jobs:
           python3 scripts/check_schemas.py --zed "$RUNNER_TEMP/zed.json" --windows-terminal "$RUNNER_TEMP/wt.json"
           npx --yes -p "ajv-cli@${AJV_CLI}" -p ajv-formats@3.0.1 ajv validate --spec=draft7 --strict=false \
             -c ajv-formats -s "$RUNNER_TEMP/zed.json" -d dist/zed/themes/lumen.json
+          # The settings schema needs a whole settings file: wrap the schemes in a minimal one.
+          python3 -c 'import json, sys; s = json.load(open(sys.argv[1]))["schemes"]; print(json.dumps({
+              "defaultProfile": "{61c54bbd-c2c6-5271-96e7-009a87ff44bf}", "profiles": {"list": []}, "schemes": s}))' \
+            dist/windows-terminal/lumen-schemes.json > "$RUNNER_TEMP/wt-settings.json"
           npx --yes -p "ajv-cli@${AJV_CLI}" -p ajv-formats@3.0.1 ajv validate --spec=draft2020 --strict=false \
-            -c ajv-formats -s "$RUNNER_TEMP/wt.json" -d dist/windows-terminal/lumen-schemes.json
+            -c ajv-formats -s "$RUNNER_TEMP/wt.json" -d "$RUNNER_TEMP/wt-settings.json"
 
   vscode:
     name: vscode

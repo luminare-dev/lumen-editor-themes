@@ -1,0 +1,183 @@
+// Zed theme extension: extension.toml and one theme family file (schema v0.2.0) with all variants.
+import { withAlpha } from '../color.mjs';
+import { ANSI_NAMES } from '../palette.mjs';
+
+const snake = (n) => n.replace(/[A-Z]/g, (c) => `_${c.toLowerCase()}`);
+
+export function style(v) {
+    const { ui, syntax: s, diff, ansi } = v.palette;
+    const a = withAlpha;
+    const st = {
+        border: ui.border,
+        'border.variant': ui.indentGuide,
+        'border.focused': ui.focus,
+        'border.selected': ui.accent,
+        'border.transparent': '#00000000',
+        'border.disabled': ui.indentGuide,
+        'elevated_surface.background': ui.bgRaised,
+        'surface.background': ui.bgAlt,
+        background: ui.bgChrome,
+        'element.background': ui.bgRaised,
+        'element.hover': ui.hover,
+        'element.active': ui.selection,
+        'element.selected': ui.selection,
+        'element.disabled': ui.bgAlt,
+        'drop_target.background': a(ui.accent, 0.2),
+        'ghost_element.background': '#00000000',
+        'ghost_element.hover': ui.hover,
+        'ghost_element.active': ui.selection,
+        'ghost_element.selected': ui.selectionInactive,
+        'ghost_element.disabled': '#00000000',
+        text: ui.fg,
+        'text.muted': ui.fgMuted,
+        'text.placeholder': ui.fgSubtle,
+        'text.disabled': ui.fgSubtle,
+        'text.accent': ui.accentText,
+        icon: ui.fg,
+        'icon.muted': ui.fgMuted,
+        'icon.disabled': ui.fgSubtle,
+        'icon.placeholder': ui.fgSubtle,
+        'icon.accent': ui.accentText,
+        'status_bar.background': ui.bgChrome,
+        'title_bar.background': ui.bgChrome,
+        'title_bar.inactive_background': ui.bgChrome,
+        'toolbar.background': ui.bg,
+        'tab_bar.background': ui.bgAlt,
+        'tab.inactive_background': ui.bgAlt,
+        'tab.active_background': ui.bg,
+        'search.match_background': ui.findMatchHighlight,
+        'panel.background': ui.bgAlt,
+        'panel.focused_border': ui.focus,
+        'pane.focused_border': ui.focus,
+        'scrollbar.thumb.background': a(ui.fgMuted, 0.25),
+        'scrollbar.thumb.hover_background': a(ui.fgMuted, 0.4),
+        'scrollbar.thumb.border': '#00000000',
+        'scrollbar.track.background': '#00000000',
+        'scrollbar.track.border': '#00000000',
+        'editor.foreground': ui.fg,
+        'editor.background': ui.bg,
+        'editor.gutter.background': ui.bg,
+        'editor.subheader.background': ui.bgAlt,
+        'editor.active_line.background': ui.lineHighlight,
+        'editor.highlighted_line.background': ui.lineHighlight,
+        'editor.line_number': ui.fgSubtle,
+        'editor.active_line_number': ui.fg,
+        'editor.invisible': ui.indentGuideActive,
+        'editor.wrap_guide': ui.indentGuide,
+        'editor.active_wrap_guide': ui.indentGuideActive,
+        'editor.indent_guide': ui.indentGuide,
+        'editor.indent_guide_active': ui.indentGuideActive,
+        'editor.document_highlight.read_background': ui.wordHighlight,
+        'editor.document_highlight.write_background': ui.selectionInactive,
+        'terminal.background': ui.bg,
+        'terminal.foreground': ui.fg,
+        'terminal.bright_foreground': ui.fg,
+        'terminal.dim_foreground': ui.fgMuted,
+        'link_text.hover': ui.accentText,
+        conflict: s.warning,
+        'conflict.background': a(s.warning, 0.12),
+        'conflict.border': s.warning,
+        created: diff.added,
+        'created.background': diff.addedBg,
+        'created.border': diff.added,
+        deleted: diff.removed,
+        'deleted.background': diff.removedBg,
+        'deleted.border': diff.removed,
+        modified: diff.changed,
+        'modified.background': diff.changedBg,
+        'modified.border': diff.changed,
+        error: s.error,
+        'error.background': diff.removedBg,
+        'error.border': s.error,
+        warning: s.warning,
+        'warning.background': a(s.warning, 0.12),
+        'warning.border': s.warning,
+        info: s.info,
+        'info.background': diff.changedBg,
+        'info.border': s.info,
+        hint: s.hint,
+        'hint.background': a(s.hint, 0.12),
+        'hint.border': s.hint,
+        success: s.string,
+        'success.background': diff.addedBg,
+        'success.border': s.string,
+        hidden: ui.fgSubtle,
+        ignored: ui.fgSubtle,
+        predictive: s.comment,
+        renamed: s.info,
+        unreachable: s.comment,
+    };
+    for (const n of ANSI_NAMES) st[`terminal.ansi.${snake(n)}`] = ansi[n];
+    for (const n of ANSI_NAMES.slice(0, 8)) st[`terminal.ansi.dim_${n}`] = withAlpha(ansi[n], 0.7);
+    st.players = [s.function, s.keyword, s.string, s.number, s.type, s.error].map((c) => ({
+        cursor: c,
+        background: c,
+        selection: a(c, 0.25),
+    }));
+    st.players[0] = { cursor: ui.cursor, background: ui.cursor, selection: a(ui.accent, v.mode === 'dark' ? 0.3 : 0.2) };
+    const sx = (color, extra = {}) => ({ color, font_style: null, font_weight: null, ...extra });
+    const italic = { font_style: 'italic' };
+    st.syntax = {
+        attribute: sx(s.attribute),
+        boolean: sx(s.constant),
+        comment: sx(s.comment, italic),
+        'comment.doc': sx(s.comment, italic),
+        constant: sx(s.constant),
+        constructor: sx(s.type),
+        embedded: sx(ui.fg),
+        emphasis: sx(s.link, italic),
+        'emphasis.strong': sx(s.number, { font_weight: 700 }),
+        enum: sx(s.type),
+        function: sx(s.function),
+        hint: sx(s.hint),
+        keyword: sx(s.keyword),
+        label: sx(s.keyword),
+        link_text: sx(s.link, italic),
+        link_uri: sx(s.link),
+        number: sx(s.number),
+        operator: sx(s.operator),
+        predictive: sx(s.comment, italic),
+        preproc: sx(s.decorator),
+        primary: sx(ui.fg),
+        property: sx(s.property),
+        punctuation: sx(s.punctuation),
+        'punctuation.bracket': sx(s.punctuation),
+        'punctuation.delimiter': sx(s.punctuation),
+        'punctuation.list_marker': sx(s.keyword),
+        'punctuation.special': sx(s.keyword),
+        string: sx(s.string),
+        'string.escape': sx(s.escape),
+        'string.regex': sx(s.regexp),
+        'string.special': sx(s.escape),
+        'string.special.symbol': sx(s.constant),
+        tag: sx(s.tag),
+        'text.literal': sx(s.string),
+        title: sx(s.heading, { font_weight: 700 }),
+        type: sx(s.type),
+        variable: sx(s.variable),
+        'variable.special': sx(s.keyword, italic),
+        'variable.parameter': sx(s.parameter, italic),
+        variant: sx(s.type),
+    };
+    return st;
+}
+
+export function build(variants, ctx) {
+    return {
+        'dist/zed/extension.toml': ctx.text(`id = "lumen-themes"
+name = "Lumen Themes"
+version = "${ctx.version}" # x-release-please-version
+schema_version = 1
+authors = ["Luminare Development"]
+description = "Lumen light and dark themes (Luminare, Graphite, Aurora, High Contrast), generated from the Lumen design tokens."
+repository = "https://github.com/luminare-dev/lumen-editor-themes"
+`),
+        'dist/zed/themes/lumen.json': ctx.json({
+            $schema: 'https://zed.dev/schema/themes/v0.2.0.json',
+            name: 'Lumen',
+            author: 'Luminare Development',
+            themes: variants.map((v) => ({ name: v.name, appearance: v.mode, style: style(v) })),
+        }),
+        'dist/zed/LICENSE': ctx.raw('LICENSE'),
+    };
+}

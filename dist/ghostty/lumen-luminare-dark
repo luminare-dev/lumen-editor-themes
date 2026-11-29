@@ -1,0 +1,25 @@
+# Lumen Luminare Dark for Ghostty (https://ghostty.org/docs/features/theme).
+# Copy to ~/.config/ghostty/themes/lumen-luminare-dark and set  theme = lumen-luminare-dark
+
+palette = 0=#17243f
+palette = 1=#ff6b61
+palette = 2=#58dd70
+palette = 3=#ffb334
+palette = 4=#9abeff
+palette = 5=#d2a9fb
+palette = 6=#5bdfff
+palette = 7=#b7c1d3
+palette = 8=#747e92
+palette = 9=#ff968b
+palette = 10=#6af682
+palette = 11=#ffd090
+palette = 12=#bdd5ff
+palette = 13=#e2c7ff
+palette = 14=#9febff
+palette = 15=#f3f6fb
+background = #0f1a30
+foreground = #f3f6fb
+cursor-color = #5bdfff
+cursor-text = #0f1a30
+selection-background = #26556e
+selection-foreground = #f3f6fb

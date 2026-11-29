@@ -1,0 +1,25 @@
+# Lumen Graphite Dark for Ghostty (https://ghostty.org/docs/features/theme).
+# Copy to ~/.config/ghostty/themes/lumen-graphite-dark and set  theme = lumen-graphite-dark
+
+palette = 0=#1e2128
+palette = 1=#ff6b61
+palette = 2=#58dd70
+palette = 3=#ffb334
+palette = 4=#4c8df6
+palette = 5=#d9a0eb
+palette = 6=#3dd0d5
+palette = 7=#b4b9c3
+palette = 8=#757981
+palette = 9=#ff968b
+palette = 10=#6af682
+palette = 11=#ffd090
+palette = 12=#6da5ff
+palette = 13=#eeb8ff
+palette = 14=#50e8ed
+palette = 15=#f2f3f5
+background = #16181d
+foreground = #f2f3f5
+cursor-color = #6ea8fe
+cursor-text = #16181d
+selection-background = #304361
+selection-foreground = #f2f3f5

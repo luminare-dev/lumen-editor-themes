@@ -1,0 +1,32 @@
+# Lumen Graphite Light for WezTerm (https://wezterm.org/config/appearance.html#defining-a-color-scheme-in-a-separate-file).
+# Put this file in ~/.config/wezterm/colors/ and set  config.color_scheme = "Lumen Graphite Light"
+
+[colors]
+foreground = "#14161a"
+background = "#ffffff"
+cursor_bg = "#1d5bd8"
+cursor_fg = "#ffffff"
+cursor_border = "#1d5bd8"
+selection_fg = "#14161a"
+selection_bg = "#d2def7"
+scrollbar_thumb = "#d9dce2"
+split = "#d9dce2"
+compose_cursor = "#9a4503"
+ansi = ["#14161a", "#b71920", "#027a3d", "#9a4503", "#1d5bd8", "#9633a5", "#00757c", "#91959b"]
+brights = ["#555b66", "#d43031", "#138847", "#b4581c", "#2c6ef4", "#af46bf", "#10838a", "#f7f8fa"]
+
+[colors.tab_bar]
+background = "#ebedf0"
+
+[colors.tab_bar.active_tab]
+bg_color = "#ffffff"
+fg_color = "#14161a"
+
+[colors.tab_bar.inactive_tab]
+bg_color = "#ebedf0"
+fg_color = "#555b66"
+
+[metadata]
+name = "Lumen Graphite Light"
+author = "Luminare Development"
+origin_url = "https://github.com/luminare-dev/lumen-editor-themes"

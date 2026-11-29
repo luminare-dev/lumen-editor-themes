@@ -1,0 +1,25 @@
+<idea-plugin>
+  <id>dev.luminare.lumen-themes</id>
+  <name>Lumen Themes</name>
+  <vendor url="https://luminare.tech">Luminare Development</vendor>
+  <description><![CDATA[
+    <p>Lumen light and dark themes for JetBrains IDEs, generated from the Lumen design tokens:
+    a UI theme and a matching editor colour scheme for each of Luminare, Graphite, Aurora and
+    High Contrast.</p>
+    <p>Every syntax colour is checked for at least 4.5:1 contrast against the editor background
+    (comments at least 3:1). The console uses the same 16 ANSI colours as the Lumen terminal
+    themes.</p>
+    <p>Open source (MIT): <a href="https://github.com/luminare-dev/lumen-editor-themes">luminare-dev/lumen-editor-themes</a>.</p>
+  ]]></description>
+  <depends>com.intellij.modules.platform</depends>
+  <extensions defaultExtensionNs="com.intellij">
+    <themeProvider id="dev.luminare.lumen-luminare-dark" path="/themes/lumen-luminare-dark.theme.json" />
+    <themeProvider id="dev.luminare.lumen-luminare-light" path="/themes/lumen-luminare-light.theme.json" />
+    <themeProvider id="dev.luminare.lumen-graphite-dark" path="/themes/lumen-graphite-dark.theme.json" />
+    <themeProvider id="dev.luminare.lumen-graphite-light" path="/themes/lumen-graphite-light.theme.json" />
+    <themeProvider id="dev.luminare.lumen-aurora-dark" path="/themes/lumen-aurora-dark.theme.json" />
+    <themeProvider id="dev.luminare.lumen-aurora-light" path="/themes/lumen-aurora-light.theme.json" />
+    <themeProvider id="dev.luminare.lumen-contrast-dark" path="/themes/lumen-contrast-dark.theme.json" />
+    <themeProvider id="dev.luminare.lumen-contrast-light" path="/themes/lumen-contrast-light.theme.json" />
+  </extensions>
+</idea-plugin>

@@ -1,0 +1,23 @@
+{
+  "name": "Lumen Luminare Dark",
+  "background": "#0F1A30",
+  "foreground": "#F3F6FB",
+  "cursorColor": "#5BDFFF",
+  "selectionBackground": "#26556E",
+  "black": "#17243F",
+  "red": "#FF6B61",
+  "green": "#58DD70",
+  "yellow": "#FFB334",
+  "blue": "#9ABEFF",
+  "purple": "#D2A9FB",
+  "cyan": "#5BDFFF",
+  "white": "#B7C1D3",
+  "brightBlack": "#747E92",
+  "brightRed": "#FF968B",
+  "brightGreen": "#6AF682",
+  "brightYellow": "#FFD090",
+  "brightBlue": "#BDD5FF",
+  "brightPurple": "#E2C7FF",
+  "brightCyan": "#9FEBFF",
+  "brightWhite": "#F3F6FB"
+}

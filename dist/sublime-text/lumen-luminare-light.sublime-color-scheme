@@ -1,0 +1,246 @@
+{
+  "name": "Lumen Luminare Light",
+  "author": "Luminare Development",
+  "variables": {},
+  "globals": {
+    "background": "#FFFFFF",
+    "foreground": "#0A1224",
+    "caret": "#1F47C4",
+    "line_highlight": "#F5F6F6",
+    "selection": "#D2DAF3",
+    "selection_border": "#D2DAF3",
+    "inactive_selection": "#E6EBF9",
+    "gutter": "#FFFFFF",
+    "gutter_foreground": "#878E9D",
+    "gutter_foreground_highlight": "#0A1224",
+    "invisibles": "#D6DDEA",
+    "guide": "#E6EBF2",
+    "active_guide": "#D6DDEA",
+    "stack_guide": "#E6EBF2",
+    "rulers": "#E6EBF2",
+    "find_highlight": "#DCBEA7",
+    "find_highlight_foreground": "#0A1224",
+    "highlight": "#9A4503",
+    "accent": "#1F47C4",
+    "brackets_options": "underline",
+    "brackets_foreground": "#1F47C4",
+    "bracket_contents_options": "underline",
+    "bracket_contents_foreground": "#1F47C4",
+    "tags_options": "stippled_underline",
+    "tags_foreground": "#881D8F",
+    "shadow": "#0F172A1F",
+    "line_diff_width": "2",
+    "line_diff_added": "#027A3D",
+    "line_diff_modified": "#1F47C4",
+    "line_diff_deleted": "#B71920",
+    "popup_css": "html { background-color: #F5F8FC; color: #0A1224; } a { color: #1F47C4; }",
+    "misspelling": "#B71920",
+    "fold_marker": "#4F5B73",
+    "minimap_border": "#D6DDEA",
+    "scroll_highlight": "#4F5B734D",
+    "scroll_selected_highlight": "#1F47C480"
+  },
+  "rules": [
+    {
+      "name": "Comments",
+      "scope": "comment, punctuation.definition.comment, string.comment",
+      "foreground": "#80899A",
+      "font_style": "italic"
+    },
+    {
+      "name": "Keywords",
+      "scope": "keyword, storage.type, storage.modifier, keyword.control",
+      "foreground": "#881D8F"
+    },
+    {
+      "name": "Operators",
+      "scope": "keyword.operator, punctuation.separator.key-value, punctuation.accessor",
+      "foreground": "#5A4F79",
+      "font_style": ""
+    },
+    {
+      "name": "Word operators",
+      "scope": "keyword.operator.new, keyword.operator.expression, keyword.operator.logical.python, keyword.operator.word",
+      "foreground": "#881D8F"
+    },
+    {
+      "name": "Punctuation",
+      "scope": "punctuation, meta.brace, punctuation.definition.tag",
+      "foreground": "#4F5B73"
+    },
+    {
+      "name": "Strings",
+      "scope": "string, punctuation.definition.string, markup.inline.raw.string",
+      "foreground": "#027A3D"
+    },
+    {
+      "name": "Template expressions",
+      "scope": "punctuation.definition.template-expression, punctuation.section.embedded",
+      "foreground": "#881D8F"
+    },
+    {
+      "name": "Escapes",
+      "scope": "constant.character.escape, constant.other.placeholder",
+      "foreground": "#9A4503"
+    },
+    {
+      "name": "Regular expressions",
+      "scope": "string.regexp",
+      "foreground": "#007572"
+    },
+    {
+      "name": "Numbers",
+      "scope": "constant.numeric",
+      "foreground": "#9A4503"
+    },
+    {
+      "name": "Constants",
+      "scope": "constant.language, constant.other, variable.other.constant, variable.other.enummember, support.constant",
+      "foreground": "#9A4503"
+    },
+    {
+      "name": "Functions",
+      "scope": "entity.name.function, support.function, meta.function-call.generic, variable.function",
+      "foreground": "#1F47C4"
+    },
+    {
+      "name": "Types and classes",
+      "scope": "entity.name.type, entity.name.class, support.type, support.class, entity.other.inherited-class, storage.type.primitive, storage.type.built-in",
+      "foreground": "#00636C"
+    },
+    {
+      "name": "Namespaces",
+      "scope": "entity.name.namespace, entity.name.module, storage.modifier.import, storage.modifier.package",
+      "foreground": "#034B56"
+    },
+    {
+      "name": "Variables",
+      "scope": "variable, meta.definition.variable, support.variable",
+      "foreground": "#0A1224"
+    },
+    {
+      "name": "Language variables",
+      "scope": "variable.language",
+      "foreground": "#881D8F",
+      "font_style": "italic"
+    },
+    {
+      "name": "Parameters",
+      "scope": "variable.parameter, meta.parameter",
+      "foreground": "#2E1F1C",
+      "font_style": "italic"
+    },
+    {
+      "name": "Properties",
+      "scope": "variable.other.property, variable.other.object.property, support.type.property-name, meta.object-literal.key, entity.name.tag.yaml",
+      "foreground": "#082434"
+    },
+    {
+      "name": "Decorators and annotations",
+      "scope": "meta.decorator, entity.name.function.decorator, storage.type.annotation, punctuation.decorator",
+      "foreground": "#00636C"
+    },
+    {
+      "name": "Tags",
+      "scope": "entity.name.tag, meta.tag.sgml",
+      "foreground": "#881D8F"
+    },
+    {
+      "name": "Attributes",
+      "scope": "entity.other.attribute-name",
+      "foreground": "#00636C",
+      "font_style": "italic"
+    },
+    {
+      "name": "CSS selectors",
+      "scope": "entity.other.attribute-name.class.css, entity.other.attribute-name.id.css, entity.name.tag.css",
+      "foreground": "#1F47C4",
+      "font_style": ""
+    },
+    {
+      "name": "Headings",
+      "scope": "markup.heading, entity.name.section",
+      "foreground": "#1F47C4",
+      "font_style": "bold"
+    },
+    {
+      "name": "Bold",
+      "scope": "markup.bold",
+      "font_style": "bold"
+    },
+    {
+      "name": "Italic",
+      "scope": "markup.italic",
+      "font_style": "italic"
+    },
+    {
+      "name": "Strikethrough",
+      "scope": "markup.strikethrough",
+      "font_style": "strikethrough"
+    },
+    {
+      "name": "Links",
+      "scope": "markup.underline.link, string.other.link",
+      "foreground": "#1F47C4",
+      "font_style": "underline"
+    },
+    {
+      "name": "Inline code",
+      "scope": "markup.inline.raw, markup.fenced_code.block",
+      "foreground": "#027A3D"
+    },
+    {
+      "name": "Quotes",
+      "scope": "markup.quote",
+      "foreground": "#80899A",
+      "font_style": "italic"
+    },
+    {
+      "name": "Lists",
+      "scope": "punctuation.definition.list.begin.markdown, beginning.punctuation.definition.list",
+      "foreground": "#881D8F"
+    },
+    {
+      "name": "Inserted",
+      "scope": "markup.inserted, punctuation.definition.inserted",
+      "foreground": "#027A3D"
+    },
+    {
+      "name": "Deleted",
+      "scope": "markup.deleted, punctuation.definition.deleted",
+      "foreground": "#B71920"
+    },
+    {
+      "name": "Changed",
+      "scope": "markup.changed, punctuation.definition.changed",
+      "foreground": "#1F47C4"
+    },
+    {
+      "name": "Diff headers",
+      "scope": "meta.diff.header, meta.diff.range",
+      "foreground": "#1F47C4"
+    },
+    {
+      "name": "Invalid",
+      "scope": "invalid, invalid.illegal",
+      "foreground": "#B71920",
+      "font_style": "underline"
+    },
+    {
+      "name": "Deprecated",
+      "scope": "invalid.deprecated",
+      "foreground": "#9A4503",
+      "font_style": "strikethrough"
+    },
+    {
+      "name": "JSON keys",
+      "scope": "support.type.property-name.json",
+      "foreground": "#082434"
+    },
+    {
+      "name": "Shell variables",
+      "scope": "variable.other.normal.shell, punctuation.definition.variable.shell",
+      "foreground": "#2E1F1C"
+    }
+  ]
+}

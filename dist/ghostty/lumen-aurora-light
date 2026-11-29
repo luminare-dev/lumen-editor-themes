@@ -1,0 +1,25 @@
+# Lumen Aurora Light for Ghostty (https://ghostty.org/docs/features/theme).
+# Copy to ~/.config/ghostty/themes/lumen-aurora-light and set  theme = lumen-aurora-light
+
+palette = 0=#1a1030
+palette = 1=#b71920
+palette = 2=#027a3d
+palette = 3=#9a4503
+palette = 4=#1f47c4
+palette = 5=#8b1b8b
+palette = 6=#006373
+palette = 7=#9791a6
+palette = 8=#574c70
+palette = 9=#d43031
+palette = 10=#138847
+palette = 11=#b4581c
+palette = 12=#2e5ce2
+palette = 13=#a430a4
+palette = 14=#1d7889
+palette = 15=#faf8fe
+background = #ffffff
+foreground = #1a1030
+cursor-color = #5b33bd
+cursor-text = #ffffff
+selection-background = #e1d9f6
+selection-foreground = #1a1030

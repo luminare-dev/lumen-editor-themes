@@ -1,0 +1,23 @@
+{
+  "name": "Lumen Graphite Light",
+  "background": "#FFFFFF",
+  "foreground": "#14161A",
+  "cursorColor": "#1D5BD8",
+  "selectionBackground": "#D2DEF7",
+  "black": "#14161A",
+  "red": "#B71920",
+  "green": "#027A3D",
+  "yellow": "#9A4503",
+  "blue": "#1D5BD8",
+  "purple": "#9633A5",
+  "cyan": "#00757C",
+  "white": "#91959B",
+  "brightBlack": "#555B66",
+  "brightRed": "#D43031",
+  "brightGreen": "#138847",
+  "brightYellow": "#B4581C",
+  "brightBlue": "#2C6EF4",
+  "brightPurple": "#AF46BF",
+  "brightCyan": "#10838A",
+  "brightWhite": "#F7F8FA"
+}

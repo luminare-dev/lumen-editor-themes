@@ -1,0 +1,460 @@
+{
+  "name": "Lumen Aurora Dark",
+  "mode": "dark",
+  "ui": {
+    "bg": "#181030",
+    "bgAlt": "#110B22",
+    "bgChrome": "#0B0716",
+    "bgRaised": "#22183F",
+    "border": "#352757",
+    "fg": "#F5F1FF",
+    "fgMuted": "#C5BCE0",
+    "fgSubtle": "#837B9D",
+    "accent": "#B79CFF",
+    "accentSecondary": "#06F2C4",
+    "accentText": "#C7B3FF",
+    "accentFg": "#120A24",
+    "focus": "#06F2C4",
+    "cursor": "#B79CFF",
+    "lineHighlight": "#231B3A",
+    "selection": "#483A6E",
+    "selectionInactive": "#312651",
+    "wordHighlight": "#3B3253",
+    "findMatch": "#805932",
+    "findMatchHighlight": "#4B3431",
+    "hover": "#2F254B",
+    "indentGuide": "#291E47",
+    "indentGuideActive": "#352757",
+    "success": "#58DD70",
+    "warning": "#FFB334",
+    "danger": "#FF6B61",
+    "info": "#7CC4FF"
+  },
+  "syntax": {
+    "keyword": "#53CFF4",
+    "function": "#C7B3FF",
+    "type": "#F29ED5",
+    "string": "#58DD70",
+    "number": "#FFB334",
+    "constant": "#FFB334",
+    "property": "#F4DFF6",
+    "parameter": "#F8E2CC",
+    "variable": "#F5F1FF",
+    "tag": "#53CFF4",
+    "attribute": "#F29ED5",
+    "operator": "#AEC0E4",
+    "punctuation": "#C5BCE0",
+    "regexp": "#00DACC",
+    "escape": "#FFB334",
+    "namespace": "#F3B7E2",
+    "decorator": "#F29ED5",
+    "heading": "#C7B3FF",
+    "link": "#C7B3FF",
+    "error": "#FF6B61",
+    "warning": "#FFB334",
+    "info": "#7CC4FF",
+    "hint": "#A8BFEC",
+    "comment": "#958CAF"
+  },
+  "ansi": {
+    "black": "#22183F",
+    "red": "#FF6B61",
+    "green": "#58DD70",
+    "yellow": "#FFB334",
+    "blue": "#7CC4FF",
+    "magenta": "#F29ED5",
+    "cyan": "#53CFF4",
+    "white": "#C5BCE0",
+    "brightBlack": "#80779A",
+    "brightRed": "#FF968B",
+    "brightGreen": "#6AF682",
+    "brightYellow": "#FFD090",
+    "brightBlue": "#ACD9FF",
+    "brightMagenta": "#FFBCE7",
+    "brightCyan": "#8CE3FF",
+    "brightWhite": "#F5F1FF"
+  },
+  "diff": {
+    "added": "#58DD70",
+    "removed": "#FF6B61",
+    "changed": "#7CC4FF",
+    "addedBg": "#22313A",
+    "removedBg": "#3D1F38",
+    "changedBg": "#26294D",
+    "addedText": "#2C5244",
+    "removedText": "#622D40"
+  },
+  "terminal": {
+    "bg": "#181030",
+    "fg": "#F5F1FF",
+    "cursor": "#B79CFF",
+    "selection": "#483A6E"
+  },
+  "contrast": [
+    {
+      "label": "syntax.keyword on the editor",
+      "ratio": 10.04,
+      "min": 4.5
+    },
+    {
+      "label": "syntax.keyword on the current line",
+      "ratio": 9,
+      "min": 4.5
+    },
+    {
+      "label": "syntax.function on the editor",
+      "ratio": 9.8,
+      "min": 4.5
+    },
+    {
+      "label": "syntax.function on the current line",
+      "ratio": 8.78,
+      "min": 4.5
+    },
+    {
+      "label": "syntax.type on the editor",
+      "ratio": 9.2,
+      "min": 4.5
+    },
+    {
+      "label": "syntax.type on the current line",
+      "ratio": 8.24,
+      "min": 4.5
+    },
+    {
+      "label": "syntax.string on the editor",
+      "ratio": 10.38,
+      "min": 4.5
+    },
+    {
+      "label": "syntax.string on the current line",
+      "ratio": 9.3,
+      "min": 4.5
+    },
+    {
+      "label": "syntax.number on the editor",
+      "ratio": 10.17,
+      "min": 4.5
+    },
+    {
+      "label": "syntax.number on the current line",
+      "ratio": 9.11,
+      "min": 4.5
+    },
+    {
+      "label": "syntax.constant on the editor",
+      "ratio": 10.17,
+      "min": 4.5
+    },
+    {
+      "label": "syntax.constant on the current line",
+      "ratio": 9.11,
+      "min": 4.5
+    },
+    {
+      "label": "syntax.property on the editor",
+      "ratio": 14.48,
+      "min": 4.5
+    },
+    {
+      "label": "syntax.property on the current line",
+      "ratio": 12.98,
+      "min": 4.5
+    },
+    {
+      "label": "syntax.parameter on the editor",
+      "ratio": 14.49,
+      "min": 4.5
+    },
+    {
+      "label": "syntax.parameter on the current line",
+      "ratio": 12.98,
+      "min": 4.5
+    },
+    {
+      "label": "syntax.variable on the editor",
+      "ratio": 16.36,
+      "min": 4.5
+    },
+    {
+      "label": "syntax.variable on the current line",
+      "ratio": 14.67,
+      "min": 4.5
+    },
+    {
+      "label": "syntax.tag on the editor",
+      "ratio": 10.04,
+      "min": 4.5
+    },
+    {
+      "label": "syntax.tag on the current line",
+      "ratio": 9,
+      "min": 4.5
+    },
+    {
+      "label": "syntax.attribute on the editor",
+      "ratio": 9.2,
+      "min": 4.5
+    },
+    {
+      "label": "syntax.attribute on the current line",
+      "ratio": 8.24,
+      "min": 4.5
+    },
+    {
+      "label": "syntax.operator on the editor",
+      "ratio": 9.92,
+      "min": 4.5
+    },
+    {
+      "label": "syntax.operator on the current line",
+      "ratio": 8.89,
+      "min": 4.5
+    },
+    {
+      "label": "syntax.punctuation on the editor",
+      "ratio": 10.08,
+      "min": 4.5
+    },
+    {
+      "label": "syntax.punctuation on the current line",
+      "ratio": 9.03,
+      "min": 4.5
+    },
+    {
+      "label": "syntax.regexp on the editor",
+      "ratio": 10.3,
+      "min": 4.5
+    },
+    {
+      "label": "syntax.regexp on the current line",
+      "ratio": 9.23,
+      "min": 4.5
+    },
+    {
+      "label": "syntax.escape on the editor",
+      "ratio": 10.17,
+      "min": 4.5
+    },
+    {
+      "label": "syntax.escape on the current line",
+      "ratio": 9.11,
+      "min": 4.5
+    },
+    {
+      "label": "syntax.namespace on the editor",
+      "ratio": 10.97,
+      "min": 4.5
+    },
+    {
+      "label": "syntax.namespace on the current line",
+      "ratio": 9.84,
+      "min": 4.5
+    },
+    {
+      "label": "syntax.decorator on the editor",
+      "ratio": 9.2,
+      "min": 4.5
+    },
+    {
+      "label": "syntax.decorator on the current line",
+      "ratio": 8.24,
+      "min": 4.5
+    },
+    {
+      "label": "syntax.heading on the editor",
+      "ratio": 9.8,
+      "min": 4.5
+    },
+    {
+      "label": "syntax.heading on the current line",
+      "ratio": 8.78,
+      "min": 4.5
+    },
+    {
+      "label": "syntax.link on the editor",
+      "ratio": 9.8,
+      "min": 4.5
+    },
+    {
+      "label": "syntax.link on the current line",
+      "ratio": 8.78,
+      "min": 4.5
+    },
+    {
+      "label": "syntax.error on the editor",
+      "ratio": 6.51,
+      "min": 4.5
+    },
+    {
+      "label": "syntax.error on the current line",
+      "ratio": 5.84,
+      "min": 4.5
+    },
+    {
+      "label": "syntax.warning on the editor",
+      "ratio": 10.17,
+      "min": 4.5
+    },
+    {
+      "label": "syntax.warning on the current line",
+      "ratio": 9.11,
+      "min": 4.5
+    },
+    {
+      "label": "syntax.info on the editor",
+      "ratio": 9.69,
+      "min": 4.5
+    },
+    {
+      "label": "syntax.info on the current line",
+      "ratio": 8.68,
+      "min": 4.5
+    },
+    {
+      "label": "syntax.hint on the editor",
+      "ratio": 9.8,
+      "min": 4.5
+    },
+    {
+      "label": "syntax.hint on the current line",
+      "ratio": 8.79,
+      "min": 4.5
+    },
+    {
+      "label": "syntax.comment on the editor",
+      "ratio": 5.75,
+      "min": 3
+    },
+    {
+      "label": "syntax.comment on the current line",
+      "ratio": 5.16,
+      "min": 3
+    },
+    {
+      "label": "text on the editor",
+      "ratio": 16.36,
+      "min": 4.5
+    },
+    {
+      "label": "text on the selection",
+      "ratio": 8.98,
+      "min": 4.5
+    },
+    {
+      "label": "text on side bars",
+      "ratio": 17.27,
+      "min": 4.5
+    },
+    {
+      "label": "text on popups",
+      "ratio": 14.88,
+      "min": 4.5
+    },
+    {
+      "label": "muted text on side bars",
+      "ratio": 10.64,
+      "min": 4.5
+    },
+    {
+      "label": "line numbers",
+      "ratio": 4.57,
+      "min": 3
+    },
+    {
+      "label": "cursor",
+      "ratio": 7.97,
+      "min": 3
+    },
+    {
+      "label": "text on added lines",
+      "ratio": 12.06,
+      "min": 4.5
+    },
+    {
+      "label": "text on removed lines",
+      "ratio": 13.03,
+      "min": 4.5
+    },
+    {
+      "label": "terminal foreground",
+      "ratio": 16.36,
+      "min": 4.5
+    },
+    {
+      "label": "ansi.red",
+      "ratio": 6.51,
+      "min": 4.5
+    },
+    {
+      "label": "ansi.green",
+      "ratio": 10.38,
+      "min": 4.5
+    },
+    {
+      "label": "ansi.yellow",
+      "ratio": 10.17,
+      "min": 4.5
+    },
+    {
+      "label": "ansi.blue",
+      "ratio": 9.69,
+      "min": 4.5
+    },
+    {
+      "label": "ansi.magenta",
+      "ratio": 9.2,
+      "min": 4.5
+    },
+    {
+      "label": "ansi.cyan",
+      "ratio": 10.04,
+      "min": 4.5
+    },
+    {
+      "label": "ansi.white",
+      "ratio": 10.08,
+      "min": 4.5
+    },
+    {
+      "label": "ansi.brightBlack",
+      "ratio": 4.35,
+      "min": 3
+    },
+    {
+      "label": "ansi.brightRed",
+      "ratio": 8.64,
+      "min": 4.5
+    },
+    {
+      "label": "ansi.brightGreen",
+      "ratio": 13.08,
+      "min": 4.5
+    },
+    {
+      "label": "ansi.brightYellow",
+      "ratio": 12.7,
+      "min": 4.5
+    },
+    {
+      "label": "ansi.brightBlue",
+      "ratio": 12.22,
+      "min": 4.5
+    },
+    {
+      "label": "ansi.brightMagenta",
+      "ratio": 11.77,
+      "min": 4.5
+    },
+    {
+      "label": "ansi.brightCyan",
+      "ratio": 12.59,
+      "min": 4.5
+    },
+    {
+      "label": "ansi.brightWhite",
+      "ratio": 16.36,
+      "min": 4.5
+    }
+  ]
+}

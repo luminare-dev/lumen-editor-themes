@@ -1,0 +1,32 @@
+# Lumen High Contrast Light for WezTerm (https://wezterm.org/config/appearance.html#defining-a-color-scheme-in-a-separate-file).
+# Put this file in ~/.config/wezterm/colors/ and set  config.color_scheme = "Lumen High Contrast Light"
+
+[colors]
+foreground = "#000000"
+background = "#ffffff"
+cursor_bg = "#0033a0"
+cursor_fg = "#ffffff"
+cursor_border = "#0033a0"
+selection_fg = "#000000"
+selection_bg = "#ccd6ec"
+scrollbar_thumb = "#4a4a4a"
+split = "#4a4a4a"
+compose_cursor = "#7a3e00"
+ansi = ["#000000", "#a30010", "#00662a", "#7a3e00", "#0033a0", "#781485", "#00585e", "#7d7d7d"]
+brights = ["#262626", "#bf2123", "#1d7c3b", "#925117", "#1048bc", "#902a9e", "#1b6d73", "#f2f2f2"]
+
+[colors.tab_bar]
+background = "#ffffff"
+
+[colors.tab_bar.active_tab]
+bg_color = "#ffffff"
+fg_color = "#000000"
+
+[colors.tab_bar.inactive_tab]
+bg_color = "#ffffff"
+fg_color = "#262626"
+
+[metadata]
+name = "Lumen High Contrast Light"
+author = "Luminare Development"
+origin_url = "https://github.com/luminare-dev/lumen-editor-themes"

@@ -1,0 +1,23 @@
+{
+  "name": "Lumen Graphite Dark",
+  "background": "#16181D",
+  "foreground": "#F2F3F5",
+  "cursorColor": "#6EA8FE",
+  "selectionBackground": "#304361",
+  "black": "#1E2128",
+  "red": "#FF6B61",
+  "green": "#58DD70",
+  "yellow": "#FFB334",
+  "blue": "#4C8DF6",
+  "purple": "#D9A0EB",
+  "cyan": "#3DD0D5",
+  "white": "#B4B9C3",
+  "brightBlack": "#757981",
+  "brightRed": "#FF968B",
+  "brightGreen": "#6AF682",
+  "brightYellow": "#FFD090",
+  "brightBlue": "#6DA5FF",
+  "brightPurple": "#EEB8FF",
+  "brightCyan": "#50E8ED",
+  "brightWhite": "#F2F3F5"
+}

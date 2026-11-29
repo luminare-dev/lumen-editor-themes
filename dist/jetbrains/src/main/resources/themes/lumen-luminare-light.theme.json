@@ -1,0 +1,351 @@
+{
+  "name": "Lumen Luminare Light",
+  "dark": false,
+  "author": "Luminare Development",
+  "editorScheme": "/themes/lumen-luminare-light.xml",
+  "colors": {
+    "bg": "#FFFFFF",
+    "bgAlt": "#E8EDF5",
+    "bgChrome": "#F3F6FB",
+    "bgRaised": "#F5F8FC",
+    "border": "#D6DDEA",
+    "fg": "#0A1224",
+    "fgMuted": "#4F5B73",
+    "fgSubtle": "#878E9D",
+    "accent": "#1F47C4",
+    "accentSecondary": "#2D63DE",
+    "accentText": "#1F47C4",
+    "accentFg": "#FFFFFF",
+    "focus": "#2B8FF0",
+    "selection": "#D2DAF3",
+    "selectionInactive": "#E6EBF9",
+    "hover": "#E7EAEF",
+    "success": "#027A3D",
+    "warning": "#9A4503",
+    "danger": "#B71920",
+    "info": "#1F47C4"
+  },
+  "ui": {
+    "*": {
+      "background": "bgAlt",
+      "foreground": "fg",
+      "infoForeground": "fgMuted",
+      "disabledForeground": "fgSubtle",
+      "selectionBackground": "selection",
+      "selectionForeground": "fg",
+      "selectionInactiveBackground": "selectionInactive",
+      "selectionBackgroundInactive": "selectionInactive",
+      "hoverBackground": "hover",
+      "borderColor": "border",
+      "separatorColor": "border",
+      "focusColor": "focus",
+      "focusedBorderColor": "focus",
+      "inactiveBackground": "bgAlt",
+      "errorForeground": "danger"
+    },
+    "ActionButton": {
+      "hoverBackground": "hover",
+      "hoverBorderColor": "hover",
+      "pressedBackground": "selection",
+      "pressedBorderColor": "selection"
+    },
+    "Button": {
+      "startBackground": "bgRaised",
+      "endBackground": "bgRaised",
+      "startBorderColor": "border",
+      "endBorderColor": "border",
+      "foreground": "fg",
+      "focusedBorderColor": "focus",
+      "default": {
+        "startBackground": "accent",
+        "endBackground": "accent",
+        "startBorderColor": "accent",
+        "endBorderColor": "accent",
+        "foreground": "accentFg",
+        "focusColor": "focus",
+        "focusedBorderColor": "focus"
+      }
+    },
+    "CheckBox": {
+      "background": "bgAlt"
+    },
+    "ComboBox": {
+      "background": "bg",
+      "nonEditableBackground": "bgRaised",
+      "ArrowButton": {
+        "background": "bgRaised",
+        "nonEditableBackground": "bgRaised"
+      }
+    },
+    "ComboPopup": {
+      "border": "border"
+    },
+    "Component": {
+      "borderColor": "border",
+      "focusColor": "focus",
+      "focusedBorderColor": "focus",
+      "errorFocusColor": "danger",
+      "inactiveErrorFocusColor": "danger",
+      "warningFocusColor": "warning",
+      "inactiveWarningFocusColor": "warning",
+      "iconColor": "fgMuted",
+      "hoverIconColor": "fg"
+    },
+    "DefaultTabs": {
+      "background": "bgAlt",
+      "underlineColor": "accent",
+      "inactiveUnderlineColor": "border",
+      "hoverBackground": "hover",
+      "borderColor": "border"
+    },
+    "DragAndDrop": {
+      "areaBackground": "selectionInactive",
+      "areaBorderColor": "accent"
+    },
+    "Editor": {
+      "background": "bg",
+      "foreground": "fg",
+      "shortcutForeground": "accentText",
+      "SearchField": {
+        "background": "bg"
+      }
+    },
+    "EditorPane": {
+      "background": "bg",
+      "inactiveBackground": "bgAlt"
+    },
+    "EditorTabs": {
+      "background": "bgAlt",
+      "underlinedTabBackground": "bg",
+      "underlinedTabForeground": "fg",
+      "underlineColor": "accent",
+      "inactiveUnderlineColor": "border",
+      "hoverBackground": "hover",
+      "inactiveColoredFileBackground": "bgAlt",
+      "borderColor": "border"
+    },
+    "FileColor": {
+      "Blue": "#C4CFEC",
+      "Green": "#BFD8D4",
+      "Orange": "#DACFC9",
+      "Rose": "#DFC7CF",
+      "Violet": "#D7C8E3",
+      "Yellow": "#DFD9D8"
+    },
+    "Label": {
+      "foreground": "fg",
+      "disabledForeground": "fgSubtle",
+      "infoForeground": "fgMuted",
+      "errorForeground": "danger",
+      "successForeground": "success"
+    },
+    "Link": {
+      "activeForeground": "accentText",
+      "hoverForeground": "accentText",
+      "pressedForeground": "accentText",
+      "visitedForeground": "accentText"
+    },
+    "List": {
+      "background": "bgAlt",
+      "hoverBackground": "hover",
+      "selectionBackground": "selection",
+      "selectionInactiveBackground": "selectionInactive",
+      "selectionForeground": "fg"
+    },
+    "MainToolbar": {
+      "background": "bgChrome",
+      "foreground": "fg",
+      "inactiveBackground": "bgChrome",
+      "Icon": {
+        "hoverBackground": "hover",
+        "pressedBackground": "selection"
+      },
+      "Dropdown": {
+        "hoverBackground": "hover",
+        "pressedBackground": "selection"
+      }
+    },
+    "MainWindow": {
+      "Tab": {
+        "background": "bgChrome",
+        "foreground": "fgMuted",
+        "selectedBackground": "bg",
+        "selectedForeground": "fg",
+        "hoverBackground": "hover",
+        "separatorColor": "border"
+      }
+    },
+    "Menu": {
+      "background": "bgRaised",
+      "foreground": "fg",
+      "selectionBackground": "selection",
+      "borderColor": "border",
+      "separatorColor": "border"
+    },
+    "MenuBar": {
+      "background": "bgChrome",
+      "borderColor": "border"
+    },
+    "MenuItem": {
+      "background": "bgRaised",
+      "selectionBackground": "selection",
+      "acceleratorForeground": "fgMuted"
+    },
+    "Notification": {
+      "background": "bgRaised",
+      "borderColor": "border",
+      "errorBackground": "bgRaised",
+      "errorBorderColor": "danger",
+      "ToolWindow": {
+        "informativeBackground": "bgRaised",
+        "errorBackground": "bgRaised",
+        "warningBackground": "bgRaised"
+      }
+    },
+    "Panel": {
+      "background": "bgAlt"
+    },
+    "Popup": {
+      "background": "bgRaised",
+      "borderColor": "border",
+      "inactiveBorderColor": "border",
+      "Header": {
+        "activeBackground": "bgRaised",
+        "inactiveBackground": "bgRaised"
+      },
+      "separatorColor": "border"
+    },
+    "PopupMenu": {
+      "background": "bgRaised",
+      "selectionBackground": "selection"
+    },
+    "ProgressBar": {
+      "progressColor": "accent",
+      "indeterminateStartColor": "accent",
+      "indeterminateEndColor": "accentSecondary",
+      "trackColor": "border",
+      "passedColor": "success",
+      "failedColor": "danger"
+    },
+    "ScrollBar": {
+      "Mac": {
+        "thumbColor": "#CACED5",
+        "hoverThumbColor": "#B0B5C0"
+      },
+      "thumbColor": "#CACED5",
+      "hoverThumbColor": "#B0B5C0",
+      "trackColor": "bg"
+    },
+    "SearchEverywhere": {
+      "Tab": {
+        "selectedBackground": "selection"
+      },
+      "SearchField": {
+        "background": "bgRaised"
+      },
+      "List": {
+        "separatorForeground": "fgMuted"
+      }
+    },
+    "Separator": {
+      "separatorColor": "border"
+    },
+    "SidePanel": {
+      "background": "bgAlt"
+    },
+    "StatusBar": {
+      "background": "bgChrome",
+      "borderColor": "border",
+      "Widget": {
+        "hoverBackground": "hover",
+        "pressedBackground": "selection"
+      }
+    },
+    "TabbedPane": {
+      "underlineColor": "accent",
+      "focusColor": "hover",
+      "hoverColor": "hover",
+      "contentAreaColor": "border"
+    },
+    "Table": {
+      "background": "bg",
+      "stripeColor": "bgAlt",
+      "selectionBackground": "selection",
+      "selectionInactiveBackground": "selectionInactive",
+      "gridColor": "border"
+    },
+    "TextArea": {
+      "background": "bg",
+      "selectionBackground": "selection"
+    },
+    "TextField": {
+      "background": "bg",
+      "selectionBackground": "selection"
+    },
+    "ToggleButton": {
+      "onBackground": "accent",
+      "onForeground": "accentFg",
+      "offBackground": "bgRaised",
+      "offForeground": "fgMuted",
+      "buttonColor": "fg"
+    },
+    "ToolTip": {
+      "background": "bgRaised",
+      "foreground": "fg",
+      "borderColor": "border",
+      "infoForeground": "fgMuted"
+    },
+    "ToolWindow": {
+      "background": "bgAlt",
+      "Header": {
+        "background": "bgAlt",
+        "inactiveBackground": "bgAlt",
+        "borderColor": "border"
+      },
+      "HeaderTab": {
+        "selectedInactiveBackground": "selectionInactive",
+        "hoverBackground": "hover",
+        "underlineColor": "accent"
+      },
+      "Button": {
+        "hoverBackground": "hover",
+        "selectedBackground": "selection"
+      },
+      "Stripe": {
+        "background": "bgChrome",
+        "borderColor": "border"
+      }
+    },
+    "Tree": {
+      "background": "bgAlt",
+      "hoverBackground": "hover",
+      "selectionBackground": "selection",
+      "selectionInactiveBackground": "selectionInactive",
+      "rowHeight": 24
+    },
+    "ValidationTooltip": {
+      "errorBackground": "bgRaised",
+      "errorBorderColor": "danger",
+      "warningBackground": "bgRaised",
+      "warningBorderColor": "warning"
+    },
+    "VersionControl": {
+      "GitLog": {
+        "localBranchIconColor": "success",
+        "remoteBranchIconColor": "accent",
+        "tagIconColor": "warning",
+        "headIconColor": "warning"
+      }
+    },
+    "WelcomeScreen": {
+      "background": "bgAlt",
+      "Projects": {
+        "background": "bgAlt",
+        "selectionBackground": "selection"
+      },
+      "SidePanel": {
+        "background": "bgChrome"
+      }
+    }
+  }
+}

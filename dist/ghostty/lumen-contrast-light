@@ -1,0 +1,25 @@
+# Lumen High Contrast Light for Ghostty (https://ghostty.org/docs/features/theme).
+# Copy to ~/.config/ghostty/themes/lumen-contrast-light and set  theme = lumen-contrast-light
+
+palette = 0=#000000
+palette = 1=#a30010
+palette = 2=#00662a
+palette = 3=#7a3e00
+palette = 4=#0033a0
+palette = 5=#781485
+palette = 6=#00585e
+palette = 7=#7d7d7d
+palette = 8=#262626
+palette = 9=#bf2123
+palette = 10=#1d7c3b
+palette = 11=#925117
+palette = 12=#1048bc
+palette = 13=#902a9e
+palette = 14=#1b6d73
+palette = 15=#f2f2f2
+background = #ffffff
+foreground = #000000
+cursor-color = #0033a0
+cursor-text = #ffffff
+selection-background = #ccd6ec
+selection-foreground = #000000

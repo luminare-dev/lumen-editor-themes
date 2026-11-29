@@ -1,0 +1,59 @@
+# Lumen High Contrast Dark for Alacritty (https://alacritty.org/config-alacritty.html).
+# Import it from alacritty.toml:  [general] import = ["~/.config/alacritty/themes/lumen-contrast-dark.toml"]
+
+[colors.primary]
+background = "#0a0a0a"
+foreground = "#ffffff"
+dim_foreground = "#e0e0e0"
+
+[colors.cursor]
+text = "#0a0a0a"
+cursor = "#ffd43b"
+
+[colors.vi_mode_cursor]
+text = "#0a0a0a"
+cursor = "#ffd43b"
+
+[colors.selection]
+text = "CellForeground"
+background = "#544719"
+
+[colors.search.matches]
+foreground = "#0a0a0a"
+background = "#ffd43b"
+
+[colors.search.focused_match]
+foreground = "#0a0a0a"
+background = "#ffe185"
+
+[colors.hints.start]
+foreground = "#0a0a0a"
+background = "#ffd43b"
+
+[colors.hints.end]
+foreground = "#0a0a0a"
+background = "#e0e0e0"
+
+[colors.footer_bar]
+foreground = "#ffffff"
+background = "#000000"
+
+[colors.normal]
+black = "#161616"
+red = "#ff8a80"
+green = "#7cff8a"
+yellow = "#ffd43b"
+blue = "#9cd3ff"
+magenta = "#fa93ec"
+cyan = "#00d4f2"
+white = "#e0e0e0"
+
+[colors.bright]
+black = "#8a8a8a"
+red = "#ffafa7"
+green = "#a8ffad"
+yellow = "#ffe185"
+blue = "#bfe2ff"
+magenta = "#ffbaf4"
+cyan = "#71e7ff"
+white = "#ffffff"

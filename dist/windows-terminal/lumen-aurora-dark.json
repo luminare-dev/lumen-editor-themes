@@ -1,0 +1,23 @@
+{
+  "name": "Lumen Aurora Dark",
+  "background": "#181030",
+  "foreground": "#F5F1FF",
+  "cursorColor": "#B79CFF",
+  "selectionBackground": "#483A6E",
+  "black": "#22183F",
+  "red": "#FF6B61",
+  "green": "#58DD70",
+  "yellow": "#FFB334",
+  "blue": "#7CC4FF",
+  "purple": "#F29ED5",
+  "cyan": "#53CFF4",
+  "white": "#C5BCE0",
+  "brightBlack": "#80779A",
+  "brightRed": "#FF968B",
+  "brightGreen": "#6AF682",
+  "brightYellow": "#FFD090",
+  "brightBlue": "#ACD9FF",
+  "brightPurple": "#FFBCE7",
+  "brightCyan": "#8CE3FF",
+  "brightWhite": "#F5F1FF"
+}

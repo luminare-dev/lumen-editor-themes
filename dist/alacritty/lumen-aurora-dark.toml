@@ -1,0 +1,59 @@
+# Lumen Aurora Dark for Alacritty (https://alacritty.org/config-alacritty.html).
+# Import it from alacritty.toml:  [general] import = ["~/.config/alacritty/themes/lumen-aurora-dark.toml"]
+
+[colors.primary]
+background = "#181030"
+foreground = "#f5f1ff"
+dim_foreground = "#c5bce0"
+
+[colors.cursor]
+text = "#181030"
+cursor = "#b79cff"
+
+[colors.vi_mode_cursor]
+text = "#181030"
+cursor = "#b79cff"
+
+[colors.selection]
+text = "CellForeground"
+background = "#483a6e"
+
+[colors.search.matches]
+foreground = "#181030"
+background = "#ffb334"
+
+[colors.search.focused_match]
+foreground = "#181030"
+background = "#ffd090"
+
+[colors.hints.start]
+foreground = "#181030"
+background = "#ffb334"
+
+[colors.hints.end]
+foreground = "#181030"
+background = "#c5bce0"
+
+[colors.footer_bar]
+foreground = "#f5f1ff"
+background = "#110b22"
+
+[colors.normal]
+black = "#22183f"
+red = "#ff6b61"
+green = "#58dd70"
+yellow = "#ffb334"
+blue = "#7cc4ff"
+magenta = "#f29ed5"
+cyan = "#53cff4"
+white = "#c5bce0"
+
+[colors.bright]
+black = "#80779a"
+red = "#ff968b"
+green = "#6af682"
+yellow = "#ffd090"
+blue = "#acd9ff"
+magenta = "#ffbce7"
+cyan = "#8ce3ff"
+white = "#f5f1ff"

@@ -1,0 +1,23 @@
+{
+  "name": "Lumen Luminare Light",
+  "background": "#FFFFFF",
+  "foreground": "#0A1224",
+  "cursorColor": "#1F47C4",
+  "selectionBackground": "#D2DAF3",
+  "black": "#0A1224",
+  "red": "#B71920",
+  "green": "#027A3D",
+  "yellow": "#9A4503",
+  "blue": "#2D63DE",
+  "purple": "#881D8F",
+  "cyan": "#00636C",
+  "white": "#8D95A3",
+  "brightBlack": "#4F5B73",
+  "brightRed": "#D43031",
+  "brightGreen": "#138847",
+  "brightYellow": "#B4581C",
+  "brightBlue": "#346EF1",
+  "brightPurple": "#A132A8",
+  "brightCyan": "#1D7882",
+  "brightWhite": "#F5F8FC"
+}

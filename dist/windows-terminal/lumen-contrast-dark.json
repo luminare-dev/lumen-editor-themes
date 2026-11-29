@@ -1,0 +1,23 @@
+{
+  "name": "Lumen High Contrast Dark",
+  "background": "#0A0A0A",
+  "foreground": "#FFFFFF",
+  "cursorColor": "#FFD43B",
+  "selectionBackground": "#544719",
+  "black": "#161616",
+  "red": "#FF8A80",
+  "green": "#7CFF8A",
+  "yellow": "#FFD43B",
+  "blue": "#9CD3FF",
+  "purple": "#FA93EC",
+  "cyan": "#00D4F2",
+  "white": "#E0E0E0",
+  "brightBlack": "#8A8A8A",
+  "brightRed": "#FFAFA7",
+  "brightGreen": "#A8FFAD",
+  "brightYellow": "#FFE185",
+  "brightBlue": "#BFE2FF",
+  "brightPurple": "#FFBAF4",
+  "brightCyan": "#71E7FF",
+  "brightWhite": "#FFFFFF"
+}

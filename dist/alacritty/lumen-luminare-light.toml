@@ -1,0 +1,59 @@
+# Lumen Luminare Light for Alacritty (https://alacritty.org/config-alacritty.html).
+# Import it from alacritty.toml:  [general] import = ["~/.config/alacritty/themes/lumen-luminare-light.toml"]
+
+[colors.primary]
+background = "#ffffff"
+foreground = "#0a1224"
+dim_foreground = "#4f5b73"
+
+[colors.cursor]
+text = "#ffffff"
+cursor = "#1f47c4"
+
+[colors.vi_mode_cursor]
+text = "#ffffff"
+cursor = "#1f47c4"
+
+[colors.selection]
+text = "CellForeground"
+background = "#d2daf3"
+
+[colors.search.matches]
+foreground = "#ffffff"
+background = "#9a4503"
+
+[colors.search.focused_match]
+foreground = "#ffffff"
+background = "#b4581c"
+
+[colors.hints.start]
+foreground = "#ffffff"
+background = "#9a4503"
+
+[colors.hints.end]
+foreground = "#ffffff"
+background = "#4f5b73"
+
+[colors.footer_bar]
+foreground = "#0a1224"
+background = "#e8edf5"
+
+[colors.normal]
+black = "#0a1224"
+red = "#b71920"
+green = "#027a3d"
+yellow = "#9a4503"
+blue = "#2d63de"
+magenta = "#881d8f"
+cyan = "#00636c"
+white = "#8d95a3"
+
+[colors.bright]
+black = "#4f5b73"
+red = "#d43031"
+green = "#138847"
+yellow = "#b4581c"
+blue = "#346ef1"
+magenta = "#a132a8"
+cyan = "#1d7882"
+white = "#f5f8fc"

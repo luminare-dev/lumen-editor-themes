@@ -1,0 +1,32 @@
+# Lumen Luminare Dark for WezTerm (https://wezterm.org/config/appearance.html#defining-a-color-scheme-in-a-separate-file).
+# Put this file in ~/.config/wezterm/colors/ and set  config.color_scheme = "Lumen Luminare Dark"
+
+[colors]
+foreground = "#f3f6fb"
+background = "#0f1a30"
+cursor_bg = "#5bdfff"
+cursor_fg = "#0f1a30"
+cursor_border = "#5bdfff"
+selection_fg = "#f3f6fb"
+selection_bg = "#26556e"
+scrollbar_thumb = "#24345a"
+split = "#24345a"
+compose_cursor = "#ffb334"
+ansi = ["#17243f", "#ff6b61", "#58dd70", "#ffb334", "#9abeff", "#d2a9fb", "#5bdfff", "#b7c1d3"]
+brights = ["#747e92", "#ff968b", "#6af682", "#ffd090", "#bdd5ff", "#e2c7ff", "#9febff", "#f3f6fb"]
+
+[colors.tab_bar]
+background = "#0a1224"
+
+[colors.tab_bar.active_tab]
+bg_color = "#0f1a30"
+fg_color = "#f3f6fb"
+
+[colors.tab_bar.inactive_tab]
+bg_color = "#0a1224"
+fg_color = "#b7c1d3"
+
+[metadata]
+name = "Lumen Luminare Dark"
+author = "Luminare Development"
+origin_url = "https://github.com/luminare-dev/lumen-editor-themes"

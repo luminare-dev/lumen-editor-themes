@@ -1,0 +1,32 @@
+# Lumen Aurora Light for WezTerm (https://wezterm.org/config/appearance.html#defining-a-color-scheme-in-a-separate-file).
+# Put this file in ~/.config/wezterm/colors/ and set  config.color_scheme = "Lumen Aurora Light"
+
+[colors]
+foreground = "#1a1030"
+background = "#ffffff"
+cursor_bg = "#5b33bd"
+cursor_fg = "#ffffff"
+cursor_border = "#5b33bd"
+selection_fg = "#1a1030"
+selection_bg = "#e1d9f6"
+scrollbar_thumb = "#ddd3f0"
+split = "#ddd3f0"
+compose_cursor = "#9a4503"
+ansi = ["#1a1030", "#b71920", "#027a3d", "#9a4503", "#1f47c4", "#8b1b8b", "#006373", "#9791a6"]
+brights = ["#574c70", "#d43031", "#138847", "#b4581c", "#2e5ce2", "#a430a4", "#1d7889", "#faf8fe"]
+
+[colors.tab_bar]
+background = "#eee8f8"
+
+[colors.tab_bar.active_tab]
+bg_color = "#ffffff"
+fg_color = "#1a1030"
+
+[colors.tab_bar.inactive_tab]
+bg_color = "#eee8f8"
+fg_color = "#574c70"
+
+[metadata]
+name = "Lumen Aurora Light"
+author = "Luminare Development"
+origin_url = "https://github.com/luminare-dev/lumen-editor-themes"

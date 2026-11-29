@@ -1,0 +1,23 @@
+{
+  "name": "Lumen Aurora Light",
+  "background": "#FFFFFF",
+  "foreground": "#1A1030",
+  "cursorColor": "#5B33BD",
+  "selectionBackground": "#E1D9F6",
+  "black": "#1A1030",
+  "red": "#B71920",
+  "green": "#027A3D",
+  "yellow": "#9A4503",
+  "blue": "#1F47C4",
+  "purple": "#8B1B8B",
+  "cyan": "#006373",
+  "white": "#9791A6",
+  "brightBlack": "#574C70",
+  "brightRed": "#D43031",
+  "brightGreen": "#138847",
+  "brightYellow": "#B4581C",
+  "brightBlue": "#2E5CE2",
+  "brightPurple": "#A430A4",
+  "brightCyan": "#1D7889",
+  "brightWhite": "#FAF8FE"
+}

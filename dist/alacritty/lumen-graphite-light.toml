@@ -1,0 +1,59 @@
+# Lumen Graphite Light for Alacritty (https://alacritty.org/config-alacritty.html).
+# Import it from alacritty.toml:  [general] import = ["~/.config/alacritty/themes/lumen-graphite-light.toml"]
+
+[colors.primary]
+background = "#ffffff"
+foreground = "#14161a"
+dim_foreground = "#555b66"
+
+[colors.cursor]
+text = "#ffffff"
+cursor = "#1d5bd8"
+
+[colors.vi_mode_cursor]
+text = "#ffffff"
+cursor = "#1d5bd8"
+
+[colors.selection]
+text = "CellForeground"
+background = "#d2def7"
+
+[colors.search.matches]
+foreground = "#ffffff"
+background = "#9a4503"
+
+[colors.search.focused_match]
+foreground = "#ffffff"
+background = "#b4581c"
+
+[colors.hints.start]
+foreground = "#ffffff"
+background = "#9a4503"
+
+[colors.hints.end]
+foreground = "#ffffff"
+background = "#555b66"
+
+[colors.footer_bar]
+foreground = "#14161a"
+background = "#ebedf0"
+
+[colors.normal]
+black = "#14161a"
+red = "#b71920"
+green = "#027a3d"
+yellow = "#9a4503"
+blue = "#1d5bd8"
+magenta = "#9633a5"
+cyan = "#00757c"
+white = "#91959b"
+
+[colors.bright]
+black = "#555b66"
+red = "#d43031"
+green = "#138847"
+yellow = "#b4581c"
+blue = "#2c6ef4"
+magenta = "#af46bf"
+cyan = "#10838a"
+white = "#f7f8fa"

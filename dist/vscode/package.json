@@ -1,0 +1,87 @@
+{
+  "name": "lumen-themes",
+  "displayName": "Lumen Themes",
+  "description": "Lumen light and dark colour themes (Luminare, Graphite, Aurora, High Contrast), generated from the Lumen design tokens.",
+  "version": "0.0.0",
+  "publisher": "luminare-dev",
+  "license": "MIT",
+  "icon": "icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/luminare-dev/lumen-editor-themes"
+  },
+  "bugs": {
+    "url": "https://github.com/luminare-dev/lumen-editor-themes/issues"
+  },
+  "homepage": "https://github.com/luminare-dev/lumen-editor-themes#readme",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "color theme",
+    "dark theme",
+    "light theme",
+    "lumen",
+    "high contrast"
+  ],
+  "galleryBanner": {
+    "color": "#060B17",
+    "theme": "dark"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "id": "lumen-luminare-dark",
+        "label": "Lumen Luminare Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/lumen-luminare-dark-color-theme.json"
+      },
+      {
+        "id": "lumen-luminare-light",
+        "label": "Lumen Luminare Light",
+        "uiTheme": "vs",
+        "path": "./themes/lumen-luminare-light-color-theme.json"
+      },
+      {
+        "id": "lumen-graphite-dark",
+        "label": "Lumen Graphite Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/lumen-graphite-dark-color-theme.json"
+      },
+      {
+        "id": "lumen-graphite-light",
+        "label": "Lumen Graphite Light",
+        "uiTheme": "vs",
+        "path": "./themes/lumen-graphite-light-color-theme.json"
+      },
+      {
+        "id": "lumen-aurora-dark",
+        "label": "Lumen Aurora Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/lumen-aurora-dark-color-theme.json"
+      },
+      {
+        "id": "lumen-aurora-light",
+        "label": "Lumen Aurora Light",
+        "uiTheme": "vs",
+        "path": "./themes/lumen-aurora-light-color-theme.json"
+      },
+      {
+        "id": "lumen-contrast-dark",
+        "label": "Lumen High Contrast Dark",
+        "uiTheme": "hc-black",
+        "path": "./themes/lumen-contrast-dark-color-theme.json"
+      },
+      {
+        "id": "lumen-contrast-light",
+        "label": "Lumen High Contrast Light",
+        "uiTheme": "hc-light",
+        "path": "./themes/lumen-contrast-light-color-theme.json"
+      }
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+id = "lumen-themes"
+name = "Lumen Themes"
+version = "0.0.0" # x-release-please-version
+schema_version = 1
+authors = ["Luminare Development"]
+description = "Lumen light and dark themes (Luminare, Graphite, Aurora, High Contrast), generated from the Lumen design tokens."
+repository = "https://github.com/luminare-dev/lumen-editor-themes"

@@ -19,11 +19,10 @@ jobs:
     if: ${{ !github.event.repository.is_template }}
     uses: ./.github/workflows/reusable-release.yml
     with:
-      test-command: python3 -m unittest discover -s tests -v && node --test tests/js/
+      test-command: python3 -m unittest discover -s tests -v && node --test "tests/js/*.test.mjs"
     permissions:
       contents: write        # release commit, tag, draft release, attached files
       pull-requests: write   # the release pull request
       issues: write          # release-please labels
       id-token: write        # Sigstore certificate for the attestation
       attestations: write    # store the attestation
-

@@ -1,0 +1,173 @@
+# Generate and check every theme, validate each format against what its app accepts, package the
+# VS Code extension (.vsix) and the JetBrains plugin (ZIP), and render the HTML previews to PNG.
+# Artifacts: "vscode-vsix", "jetbrains-plugin", "previews". Nothing is published to any
+# marketplace here.
+name: themes
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: themes-${{ github.event.pull_request.number || github.sha }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+env:
+  VSCODE_TAG: "1.148.0"        # VS Code release whose registered colour ids are checked
+  AJV_CLI: "5.0.0"
+
+jobs:
+  generate:
+    name: generate
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    steps:
+      - name: Check out
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up Node.js
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 22
+
+      - name: Shared token code matches shared.lock (offline and at the source commit)
+        run: python3 scripts/check_shared.py fetch
+
+      - name: Committed themes match the generator
+        run: node scripts/build.mjs --check
+
+      - name: Contrast report
+        run: node scripts/build.mjs --report
+
+      - name: Palette and generator tests (node --test)
+        run: node --test "tests/js/*.test.mjs"
+
+      - name: Install Neovim (headless load test)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq neovim >/dev/null
+          nvim --version | head -1
+
+      - name: Format tests (parsers, contrast, Neovim headless)
+        run: python3 -m unittest tests.test_outputs -v
+
+      - name: VS Code colour ids exist in VS Code ${{ env.VSCODE_TAG }}
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth 1 --branch "$VSCODE_TAG" --filter=blob:none --sparse \
+            https://github.com/microsoft/vscode.git "$RUNNER_TEMP/vscode"
+          git -C "$RUNNER_TEMP/vscode" sparse-checkout set src/vs/platform src/vs/workbench src/vs/editor
+          python3 scripts/check_vscode_colors.py --src "$RUNNER_TEMP/vscode/src/vs"
+
+      - name: Zed and Windows Terminal schemas
+        run: |
+          set -euo pipefail
+          curl -fsSL -o "$RUNNER_TEMP/zed.json" https://zed.dev/schema/themes/v0.2.0.json
+          curl -fsSL -o "$RUNNER_TEMP/wt.json" https://aka.ms/terminal-profiles-schema
+          python3 scripts/check_schemas.py --zed "$RUNNER_TEMP/zed.json" --windows-terminal "$RUNNER_TEMP/wt.json"
+          npx --yes -p "ajv-cli@${AJV_CLI}" -p ajv-formats@3.0.1 ajv validate --spec=draft7 --strict=false \
+            -c ajv-formats -s "$RUNNER_TEMP/zed.json" -d dist/zed/themes/lumen.json
+          npx --yes -p "ajv-cli@${AJV_CLI}" -p ajv-formats@3.0.1 ajv validate --spec=draft2020 --strict=false \
+            -c ajv-formats -s "$RUNNER_TEMP/wt.json" -d dist/windows-terminal/lumen-schemes.json
+
+  vscode:
+    name: vscode
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    steps:
+      - name: Check out
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up Node.js
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 22
+
+      - name: Package the extension (vsce)
+        run: bash scripts/package_editors.sh packages vscode
+
+      - name: Keep the .vsix
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: vscode-vsix
+          path: packages/*.vsix
+          if-no-files-found: error
+          retention-days: 30
+
+  jetbrains:
+    name: jetbrains
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    permissions:
+      contents: read
+    steps:
+      - name: Check out
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up Java 21
+        uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - name: Build the plugin (IntelliJ Platform Gradle Plugin)
+        run: bash scripts/package_editors.sh packages jetbrains
+
+      - name: Keep the plugin ZIP
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: jetbrains-plugin
+          path: packages/*.zip
+          if-no-files-found: error
+          retention-days: 30
+
+  previews:
+    name: previews
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    steps:
+      - name: Check out
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up Node.js
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 22
+
+      - name: HTML previews
+        run: node scripts/preview.mjs out/previews
+
+      - name: Render with Chromium (Playwright)
+        run: |
+          cd ci/playwright
+          npm ci --no-audit --no-fund
+          npx playwright install --with-deps chromium >/dev/null
+          node screenshots.mjs "$GITHUB_WORKSPACE/out/previews" "$GITHUB_WORKSPACE/screenshots"
+
+      - name: Keep the previews
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: previews
+          path: |
+            screenshots/
+            out/previews/
+          if-no-files-found: error
+          retention-days: 30

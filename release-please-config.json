@@ -67,6 +67,38 @@
     }
   ],
   "packages": {
-    ".": {}
+    ".": {
+      "extra-files": [
+        {
+          "type": "json",
+          "path": "dist/vscode/package.json",
+          "jsonpath": "$.version"
+        },
+        {
+          "type": "generic",
+          "path": "dist/zed/extension.toml"
+        },
+        {
+          "type": "json",
+          "path": "dist/obsidian/luminare/manifest.json",
+          "jsonpath": "$.version"
+        },
+        {
+          "type": "json",
+          "path": "dist/obsidian/graphite/manifest.json",
+          "jsonpath": "$.version"
+        },
+        {
+          "type": "json",
+          "path": "dist/obsidian/aurora/manifest.json",
+          "jsonpath": "$.version"
+        },
+        {
+          "type": "json",
+          "path": "dist/obsidian/contrast/manifest.json",
+          "jsonpath": "$.version"
+        }
+      ]
+    }
   }
 }
